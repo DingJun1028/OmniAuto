@@ -21,16 +21,16 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "d9261b5e40ff25d1afbec579311c84443bcbec5bed84eeec9e6e8d42aebc3cf3",
+        "hash_lock": "992009ed40020fb88726615e55c6ca5738f7a58920882406bd81ff2e8ae9cdd5",
         "kind": "5T-Canon-Proof-M2-文字解析"
       },
-      "hashLock": "d9261b5e40ff25d1afbec579311c84443bcbec5bed84eeec9e6e8d42aebc3cf3",
-      "timestamp": 1788516838,
-      "uuid": "026161b7-4f5f-49e8-abff-f8c5153b702c",
+      "hashLock": "992009ed40020fb88726615e55c6ca5738f7a58920882406bd81ff2e8ae9cdd5",
+      "timestamp": 1788575799,
+      "uuid": "9f85ee54-bb9e-41ce-9909-896aaaea4a4a",
       "version": "ESG GO v0.12"
     },
     "meta": {
-      "generated_at": "2026-09-04T10:13:58Z",
+      "generated_at": "2026-09-05T02:36:39Z",
       "module": {
         "code_function": "parse_script",
         "code_module": "parser",
@@ -42,7 +42,7 @@
           "function_exists": true,
           "module_file": "C:\\Project\\aistation\\src\\parser.py",
           "module_imported": true,
-          "module_sha256": "64d53d937e739c1b1670ccc7d15454d089e87c94623d8ec5036125b1b6c15750"
+          "module_sha256": "70f66d16bf883ad9237bd88e7d49a4c6381b5decccb7361d16dbced5a648ba6f"
         }
       },
       "produced_by": "inclusionai/ling-3.0-flash-fin:free",
@@ -58,7 +58,7 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "d9261b5e40ff25d1afbec579311c84443bcbec5bed84eeec9e6e8d42aebc3cf3",
+        "hash_lock": "992009ed40020fb88726615e55c6ca5738f7a58920882406bd81ff2e8ae9cdd5",
         "kind": "5T-Canon-Proof-M2-文字解析"
       },
       "module_probe": {
@@ -66,7 +66,7 @@
         "function_exists": true,
         "module_file": "C:\\Project\\aistation\\src\\parser.py",
         "module_imported": true,
-        "module_sha256": "64d53d937e739c1b1670ccc7d15454d089e87c94623d8ec5036125b1b6c15750"
+        "module_sha256": "70f66d16bf883ad9237bd88e7d49a4c6381b5decccb7361d16dbced5a648ba6f"
       },
       "quality_gate": "PASSED"
     },
@@ -80,10 +80,10 @@
         "Real probe: module imported=True",
         "Real probe: function callable=True"
       ],
-      "uuid": "026161b7-4f5f-49e8-abff-f8c5153b702c"
+      "uuid": "9f85ee54-bb9e-41ce-9909-896aaaea4a4a"
     },
     "trackable": {
-      "iso_8601": "2026-09-04T10:13:58Z",
+      "iso_8601": "2026-09-05T02:36:39Z",
       "lifecycle_hooks": [
         "module_probe::M2",
         "extract_essence",
@@ -92,18 +92,18 @@
         "hash_lock",
         "freeze"
       ],
-      "timestamp": 1788516838
+      "timestamp": 1788575799
     },
     "transparent": {
       "algorithm_open": "src/parser.py",
-      "module_sha256": "64d53d937e739c1b1670ccc7d15454d089e87c94623d8ec5036125b1b6c15750",
+      "module_sha256": "70f66d16bf883ad9237bd88e7d49a4c6381b5decccb7361d16dbced5a648ba6f",
       "transparent_audit": true,
       "version": "ESG GO v0.12 (InfoOne Core)",
       "zero_hallucination": "verified-via-real-probe"
     },
     "trustworthy": {
       "frozen": true,
-      "hash_lock": "d9261b5e40ff25d1afbec579311c84443bcbec5bed84eeec9e6e8d42aebc3cf3",
+      "hash_lock": "992009ed40020fb88726615e55c6ca5738f7a58920882406bd81ff2e8ae9cdd5",
       "immutable": true,
       "object_freeze": "@dataclass(frozen=True)"
     }

@@ -21,19 +21,19 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "b23dd440360aea233e90601a723da53d9444e9ff4879ecec5e9e67036b319915",
+        "hash_lock": "6d31c7b28157134d9c44ae11cb937d95e4b42e82b558cad02c54040b51bc201f",
         "kind": "5T-Canon-Proof"
       },
-      "hashLock": "b23dd440360aea233e90601a723da53d9444e9ff4879ecec5e9e67036b319915",
-      "timestamp": 1788516704,
-      "uuid": "bef15f3b-91a9-450b-afbd-fad726c4b540",
+      "hashLock": "6d31c7b28157134d9c44ae11cb937d95e4b42e82b558cad02c54040b51bc201f",
+      "timestamp": 1788575699,
+      "uuid": "a60ea0c2-907e-4b74-ac09-ec49eb6a14fb",
       "version": "ESG GO v0.12"
     },
     "meta": {
       "command": "Hermes Agent / Celestial Command",
       "core_license": "AGPL-3.0",
       "entropy_target": "< 0.1",
-      "generated_at": "2026-09-04T10:11:44Z",
+      "generated_at": "2026-09-05T02:34:59Z",
       "generated_by_model": "inclusionai/ling-3.0-flash-fin:free",
       "produced_by": "inclusionai/ling-3.0-flash-fin:free",
       "protocol": "5T (Traceable·Trackable·Tangible·Transparent·Trustworthy)",
@@ -48,7 +48,7 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "b23dd440360aea233e90601a723da53d9444e9ff4879ecec5e9e67036b319915",
+        "hash_lock": "6d31c7b28157134d9c44ae11cb937d95e4b42e82b558cad02c54040b51bc201f",
         "kind": "5T-Canon-Proof"
       },
       "quality_gate": "PASSED"
@@ -62,10 +62,10 @@
         "soul.md §三 蜂群靈魂執行鏈",
         "OA-Team 5T Verification Skill"
       ],
-      "uuid": "bef15f3b-91a9-450b-afbd-fad726c4b540"
+      "uuid": "a60ea0c2-907e-4b74-ac09-ec49eb6a14fb"
     },
     "trackable": {
-      "iso_8601": "2026-09-04T10:11:44Z",
+      "iso_8601": "2026-09-05T02:34:59Z",
       "lifecycle_hooks": [
         "extract_essence",
         "swarm_dispatch",
@@ -80,7 +80,7 @@
         "Hash Lock → SHA-256 digest",
         "Object.freeze() → LockedArtifact (frozen=True)"
       ],
-      "timestamp": 1788516704
+      "timestamp": 1788575699
     },
     "transparent": {
       "algorithm_open": "gate5t.py source publicly auditable",
@@ -91,10 +91,10 @@
     },
     "trustworthy": {
       "frozen": true,
-      "hash_lock": "b23dd440360aea233e90601a723da53d9444e9ff4879ecec5e9e67036b319915",
+      "hash_lock": "6d31c7b28157134d9c44ae11cb937d95e4b42e82b558cad02c54040b51bc201f",
       "immutable": true,
       "object_freeze": "LockedArtifact is @dataclass(frozen=True)",
-      "sha256_digest": "b23dd440360aea233e90601a723da53d9444e9ff4879ecec5e9e67036b319915",
+      "sha256_digest": "6d31c7b28157134d9c44ae11cb937d95e4b42e82b558cad02c54040b51bc201f",
       "tamper_detection": "verify_locked() re-checks hash on every access"
     }
   }

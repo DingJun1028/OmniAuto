@@ -21,17 +21,17 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "07fb6b6335f369317fb0a068fb45024cf3a6dad4bf6bed0ff5464693a2619d04",
+        "hash_lock": "9202265a34db2161c1619eae94da8336b1003b1122e7665df7e2956e4205b8e0",
         "kind": "5T-Canon-Proof-CrossVerify-primary"
       },
-      "hashLock": "07fb6b6335f369317fb0a068fb45024cf3a6dad4bf6bed0ff5464693a2619d04",
-      "timestamp": 1788516667,
-      "uuid": "4d3b1691-0d78-48bf-bb27-6fa1b90b06c0",
+      "hashLock": "9202265a34db2161c1619eae94da8336b1003b1122e7665df7e2956e4205b8e0",
+      "timestamp": 1788575699,
+      "uuid": "c9bf2736-a30b-486d-8b49-4f4cc7ac415c",
       "version": "ESG GO v0.12"
     },
     "meta": {
       "cross_verify_purpose": "Independent model produces identical 5T-pass verdict",
-      "generated_at": "2026-09-04T10:11:07Z",
+      "generated_at": "2026-09-05T02:34:59Z",
       "produced_by": "inclusionai/ling-3.0-flash-fin:free",
       "protocol": "5T (Traceable·Trackable·Tangible·Transparent·Trustworthy)",
       "system_version": "ESG GO v0.12 (InfoOne Core)"
@@ -45,7 +45,7 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "07fb6b6335f369317fb0a068fb45024cf3a6dad4bf6bed0ff5464693a2619d04",
+        "hash_lock": "9202265a34db2161c1619eae94da8336b1003b1122e7665df7e2956e4205b8e0",
         "kind": "5T-Canon-Proof-CrossVerify-primary"
       },
       "quality_gate": "PASSED"
@@ -60,10 +60,10 @@
         "OA-Team 5T Verification Skill",
         "cross-verify-by-inclusionai/ling-3.0-flash-fin:free"
       ],
-      "uuid": "4d3b1691-0d78-48bf-bb27-6fa1b90b06c0"
+      "uuid": "c9bf2736-a30b-486d-8b49-4f4cc7ac415c"
     },
     "trackable": {
-      "iso_8601": "2026-09-04T10:11:07Z",
+      "iso_8601": "2026-09-05T02:34:59Z",
       "lifecycle_hooks": [
         "extract_essence",
         "swarm_dispatch",
@@ -71,7 +71,7 @@
         "hash_lock",
         "freeze"
       ],
-      "timestamp": 1788516667
+      "timestamp": 1788575699
     },
     "transparent": {
       "transparent_audit": true,
@@ -80,7 +80,7 @@
     },
     "trustworthy": {
       "frozen": true,
-      "hash_lock": "07fb6b6335f369317fb0a068fb45024cf3a6dad4bf6bed0ff5464693a2619d04",
+      "hash_lock": "9202265a34db2161c1619eae94da8336b1003b1122e7665df7e2956e4205b8e0",
       "immutable": true,
       "object_freeze": "@dataclass(frozen=True)"
     }

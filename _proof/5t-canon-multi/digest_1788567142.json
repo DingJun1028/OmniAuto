@@ -1,0 +1,39 @@
+{
+  "timestamp": 1788567142,
+  "total_repos": 3,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 2,
+  "entropy": 0.0,
+  "escalation": "OK",
+  "repo_proofs": [
+    {
+      "repo_id": "aistation",
+      "status": "ok",
+      "hash_lock": "79c236c0c89075110fd8cd3c9f5efac7089d0c26476507971b094f823314dbc5",
+      "five_t_passed": true,
+      "duration_s": 0.3195333480834961,
+      "error": null,
+      "proof_path": "C:\\Project\\aistation\\_proof\\5t-canon\\repo_aistation.json"
+    },
+    {
+      "repo_id": "ftg-journey",
+      "status": "skip",
+      "hash_lock": "",
+      "five_t_passed": false,
+      "duration_s": 0.0,
+      "error": "repo not found: C:\\Project\\ftg-journey",
+      "proof_path": null
+    },
+    {
+      "repo_id": "omni-factory",
+      "status": "skip",
+      "hash_lock": "",
+      "five_t_passed": false,
+      "duration_s": 0.0,
+      "error": "repo not found: C:\\Project\\omni-factory",
+      "proof_path": null
+    }
+  ],
+  "digest_hash": "232b87bde6505f36d3980a410553c635b9472337efce90b3dff11336c0c350e3"
+}

@@ -21,16 +21,16 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "889c577bb398e58f3cc3537cbadd4404b86358f6f395c59a42fafddf2d5bcef1",
+        "hash_lock": "7308cddbb06309344dc47bc47601ac2ce91cfd19a11490721ad3c272c31e3652",
         "kind": "5T-Canon-Proof-M6-雲端儲存"
       },
-      "hashLock": "889c577bb398e58f3cc3537cbadd4404b86358f6f395c59a42fafddf2d5bcef1",
-      "timestamp": 1788516838,
-      "uuid": "56612f57-abce-49a6-840e-f3713dc19fe3",
+      "hashLock": "7308cddbb06309344dc47bc47601ac2ce91cfd19a11490721ad3c272c31e3652",
+      "timestamp": 1788575799,
+      "uuid": "b607e316-f0e4-4e7e-8d73-d47f713e3834",
       "version": "ESG GO v0.12"
     },
     "meta": {
-      "generated_at": "2026-09-04T10:13:58Z",
+      "generated_at": "2026-09-05T02:36:39Z",
       "module": {
         "code_function": "publish",
         "code_module": "storage",
@@ -58,7 +58,7 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "889c577bb398e58f3cc3537cbadd4404b86358f6f395c59a42fafddf2d5bcef1",
+        "hash_lock": "7308cddbb06309344dc47bc47601ac2ce91cfd19a11490721ad3c272c31e3652",
         "kind": "5T-Canon-Proof-M6-雲端儲存"
       },
       "module_probe": {
@@ -80,10 +80,10 @@
         "Real probe: module imported=True",
         "Real probe: function callable=True"
       ],
-      "uuid": "56612f57-abce-49a6-840e-f3713dc19fe3"
+      "uuid": "b607e316-f0e4-4e7e-8d73-d47f713e3834"
     },
     "trackable": {
-      "iso_8601": "2026-09-04T10:13:58Z",
+      "iso_8601": "2026-09-05T02:36:39Z",
       "lifecycle_hooks": [
         "module_probe::M6",
         "extract_essence",
@@ -92,7 +92,7 @@
         "hash_lock",
         "freeze"
       ],
-      "timestamp": 1788516838
+      "timestamp": 1788575799
     },
     "transparent": {
       "algorithm_open": "src/storage.py",
@@ -103,7 +103,7 @@
     },
     "trustworthy": {
       "frozen": true,
-      "hash_lock": "889c577bb398e58f3cc3537cbadd4404b86358f6f395c59a42fafddf2d5bcef1",
+      "hash_lock": "7308cddbb06309344dc47bc47601ac2ce91cfd19a11490721ad3c272c31e3652",
       "immutable": true,
       "object_freeze": "@dataclass(frozen=True)"
     }

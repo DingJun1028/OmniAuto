@@ -1,42 +1,42 @@
 {
   "5T_Module_Proofs_Index": {
     "all_passed": true,
-    "generated_at": "2026-09-04T10:13:58Z",
+    "generated_at": "2026-09-05T02:36:39Z",
     "modules": [
       {
         "5t_passed": true,
         "function_exists": true,
-        "hash_lock": "787b41e7067e81b6a27867426791b3a0c5905d23e86795303f43e1236c8b2c8b",
+        "hash_lock": "69224fdb378920422b4ef00d8eb472d9410c48a618125ef3b1ea7ff5e71c60aa",
         "module_id": "M1",
         "module_imported": true,
-        "module_sha256": "c6e58df5a6b41d4e0867e081fb80f365576a0da542edb54053187ce589401075",
+        "module_sha256": "0c543fbcc4861b125b213afa70255844651d3905c91b23b06ac16c39c1edec56",
         "name": "編排中心",
         "proof_file": "_proof/5t-modules/module_M1_編排中心.json"
       },
       {
         "5t_passed": true,
         "function_exists": true,
-        "hash_lock": "d9261b5e40ff25d1afbec579311c84443bcbec5bed84eeec9e6e8d42aebc3cf3",
+        "hash_lock": "992009ed40020fb88726615e55c6ca5738f7a58920882406bd81ff2e8ae9cdd5",
         "module_id": "M2",
         "module_imported": true,
-        "module_sha256": "64d53d937e739c1b1670ccc7d15454d089e87c94623d8ec5036125b1b6c15750",
+        "module_sha256": "70f66d16bf883ad9237bd88e7d49a4c6381b5decccb7361d16dbced5a648ba6f",
         "name": "文字解析",
         "proof_file": "_proof/5t-modules/module_M2_文字解析.json"
       },
       {
         "5t_passed": true,
         "function_exists": true,
-        "hash_lock": "1518e9da032400302f167ed4ca59a19ac3bdae6b6a465ae33097b92848d0d6c5",
+        "hash_lock": "39d087d8e9220549bb73839ffb0a7f73ab0a8d00b4b49d2511c55f10ad132b7a",
         "module_id": "M3",
         "module_imported": true,
-        "module_sha256": "2534b856625e754714648e541a42674c042716726a32719fa67b57a3c0943bd7",
+        "module_sha256": "e15c726424ade5da9535fcb4d21bf9de94b5da314bb36332ef790afc83c2322b",
         "name": "語音合成",
         "proof_file": "_proof/5t-modules/module_M3_語音合成.json"
       },
       {
         "5t_passed": true,
         "function_exists": true,
-        "hash_lock": "443d7901c4d6c4612cd2054c05b623523d0fd10710f2347e3ff50cd932a412a3",
+        "hash_lock": "f5c3eba3bf12f46f34ca972f02f9355902bf842044b95eacdde3b10e30a78809",
         "module_id": "M4",
         "module_imported": true,
         "module_sha256": "c998679626b698c66c3abf712d69621186d10ef02e43662c1d9c39df9e572575",
@@ -46,17 +46,17 @@
       {
         "5t_passed": true,
         "function_exists": true,
-        "hash_lock": "12d58c467a78c468b6fd0584265a8dd89d0b0590d0da9851865acf00715ab9e6",
+        "hash_lock": "299cad5b563febb4666ce3caccb916fd063bd047216e9fe2a90c4e7baa08d0d5",
         "module_id": "M5",
         "module_imported": true,
-        "module_sha256": "f881330fa25b464be2f26954b717df6328aca918cdcc67c37c71e4fc91a50b16",
+        "module_sha256": "a4a5b2e05135d2a3094bf38990d6051e80ca82c7c144f36fb1ab6a1f4e2d86ca",
         "name": "渲染引擎",
         "proof_file": "_proof/5t-modules/module_M5_渲染引擎.json"
       },
       {
         "5t_passed": true,
         "function_exists": true,
-        "hash_lock": "889c577bb398e58f3cc3537cbadd4404b86358f6f395c59a42fafddf2d5bcef1",
+        "hash_lock": "7308cddbb06309344dc47bc47601ac2ce91cfd19a11490721ad3c272c31e3652",
         "module_id": "M6",
         "module_imported": true,
         "module_sha256": "07cd30eed03b5a888da745dd0fcf961b6d7547c07add9dad39c6fd95413007d6",
@@ -66,10 +66,10 @@
       {
         "5t_passed": true,
         "function_exists": true,
-        "hash_lock": "97fd1276554f6ae19eb67c50ea1f2a372c98c5b03d4601d3f56c1266fd6a8a71",
+        "hash_lock": "4c795fe0a22f4641935a2492bfe91c35f99362dc472f4942104671869a31e47e",
         "module_id": "M7",
         "module_imported": true,
-        "module_sha256": "29240ccf4233b33bf0606f8015ebc4431507a1f778932eb93680aabee91f08f3",
+        "module_sha256": "97d296dff64973a2d7742251c95f7850add9d49925f8db8f57340904fe355eb9",
         "name": "溯源庫",
         "proof_file": "_proof/5t-modules/module_M7_溯源庫.json"
       }

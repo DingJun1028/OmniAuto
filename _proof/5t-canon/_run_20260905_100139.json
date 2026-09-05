@@ -1,0 +1,66 @@
+{
+  "started": "2026-09-05T10:01:39.842423",
+  "finished": "2026-09-05T10:01:56.283347",
+  "duration_s": 16.440924,
+  "steps": {
+    "primary": 0,
+    "cross": 0,
+    "modules": 0
+  },
+  "qc_results": {
+    "primary": {
+      "passed": true,
+      "hash_lock": "dc3b4a6622c3d7b87892637c76aed9d7e661381d0bd353b229afdb32040c144e",
+      "uuid": "156e6f24-3656-4095-b040-bb7281033172",
+      "checks": {
+        "Tangible": true,
+        "Traceable": true,
+        "Trackable": true,
+        "Transparent": true,
+        "Trustworthy": true
+      }
+    },
+    "crossA": {
+      "passed": true,
+      "hash_lock": "9c3b9b61376d23f65b8a32aa8b1443cdef2dffae6e13f81a930a172b0d741ab7",
+      "uuid": "9576abe0-3b1c-484d-88ee-af6d046e7b3d",
+      "checks": {
+        "Tangible": true,
+        "Traceable": true,
+        "Trackable": true,
+        "Transparent": true,
+        "Trustworthy": true
+      }
+    },
+    "crossB": {
+      "passed": true,
+      "hash_lock": "261d4e793d520c6a40355e0715cc7b2a5fec80bbcc0d143c28794715b08c864a",
+      "uuid": "5b71c1b8-3de3-4566-a2e1-7b59114d454f",
+      "checks": {
+        "Tangible": true,
+        "Traceable": true,
+        "Trackable": true,
+        "Transparent": true,
+        "Trustworthy": true
+      }
+    },
+    "modules": {
+      "passed": true,
+      "total": 7
+    }
+  },
+  "kb_results": {
+    "tdai_written": false,
+    "vault_written": true,
+    "errors": [
+      "tdai ConnectError"
+    ],
+    "moc_path": "C:\\Users\\dingj\\iCloudDrive\\iCloud~md~obsidian\\DingJun\\04-Index\\5T-Canon-Daily.md"
+  },
+  "ops_results": {
+    "dispatched": true,
+    "entropy": 0.0,
+    "escalation": "OK",
+    "failures": 0
+  }
+}

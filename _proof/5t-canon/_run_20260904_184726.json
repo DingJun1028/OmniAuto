@@ -1,0 +1,40 @@
+{
+  "started": "2026-09-04T18:47:26.232340",
+  "finished": "2026-09-04T18:47:40.015200",
+  "duration_s": 13.78286,
+  "steps": {
+    "primary": 0,
+    "cross": 0,
+    "modules": 0
+  },
+  "qc_results": {
+    "primary": {
+      "passed": false,
+      "reason": "missing"
+    },
+    "crossA": {
+      "passed": false,
+      "reason": "missing"
+    },
+    "crossB": {
+      "passed": false,
+      "reason": "missing"
+    },
+    "modules": {
+      "passed": true,
+      "total": 7
+    }
+  },
+  "kb_results": {
+    "tdai_written": false,
+    "vault_written": false,
+    "errors": [
+      "tdai ConnectError"
+    ]
+  },
+  "ops_results": {
+    "dispatched": true,
+    "entropy": 1.0,
+    "escalation": "P0"
+  }
+}

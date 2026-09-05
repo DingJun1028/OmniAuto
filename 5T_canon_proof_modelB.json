@@ -21,17 +21,17 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "6acbfd27fb924b553a1dcbab9605eb4472095a64ba10b95084744f513cf1e5c1",
+        "hash_lock": "e829d6e79ad456e6f44cb3c914b576f2fa6f22ad3465be928ee67a9befcb892b",
         "kind": "5T-Canon-Proof-CrossVerify-cross"
       },
-      "hashLock": "6acbfd27fb924b553a1dcbab9605eb4472095a64ba10b95084744f513cf1e5c1",
-      "timestamp": 1788516667,
-      "uuid": "4589e1b5-f803-4420-88e2-f20de942eda8",
+      "hashLock": "e829d6e79ad456e6f44cb3c914b576f2fa6f22ad3465be928ee67a9befcb892b",
+      "timestamp": 1788575699,
+      "uuid": "17904da8-6e07-43b0-a99e-23307535d9da",
       "version": "ESG GO v0.12"
     },
     "meta": {
       "cross_verify_purpose": "Independent model produces identical 5T-pass verdict",
-      "generated_at": "2026-09-04T10:11:07Z",
+      "generated_at": "2026-09-05T02:34:59Z",
       "produced_by": "ollama/gemma4-3b-it",
       "protocol": "5T (Traceable·Trackable·Tangible·Transparent·Trustworthy)",
       "system_version": "ESG GO v0.12 (InfoOne Core)"
@@ -45,7 +45,7 @@
           "Transparent": true,
           "Trustworthy": true
         },
-        "hash_lock": "6acbfd27fb924b553a1dcbab9605eb4472095a64ba10b95084744f513cf1e5c1",
+        "hash_lock": "e829d6e79ad456e6f44cb3c914b576f2fa6f22ad3465be928ee67a9befcb892b",
         "kind": "5T-Canon-Proof-CrossVerify-cross"
       },
       "quality_gate": "PASSED"
@@ -60,10 +60,10 @@
         "OA-Team 5T Verification Skill",
         "cross-verify-by-ollama/gemma4-3b-it"
       ],
-      "uuid": "4589e1b5-f803-4420-88e2-f20de942eda8"
+      "uuid": "17904da8-6e07-43b0-a99e-23307535d9da"
     },
     "trackable": {
-      "iso_8601": "2026-09-04T10:11:07Z",
+      "iso_8601": "2026-09-05T02:34:59Z",
       "lifecycle_hooks": [
         "extract_essence",
         "swarm_dispatch",
@@ -71,7 +71,7 @@
         "hash_lock",
         "freeze"
       ],
-      "timestamp": 1788516667
+      "timestamp": 1788575699
     },
     "transparent": {
       "transparent_audit": true,
@@ -80,7 +80,7 @@
     },
     "trustworthy": {
       "frozen": true,
-      "hash_lock": "6acbfd27fb924b553a1dcbab9605eb4472095a64ba10b95084744f513cf1e5c1",
+      "hash_lock": "e829d6e79ad456e6f44cb3c914b576f2fa6f22ad3465be928ee67a9befcb892b",
       "immutable": true,
       "object_freeze": "@dataclass(frozen=True)"
     }

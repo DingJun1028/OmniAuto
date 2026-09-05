@@ -1,0 +1,178 @@
+{
+  "dispatched_at": "2026-09-05T02:35:12Z",
+  "webhook_url": "http://localhost:8644/webhooks/aistation-done",
+  "total_events": 10,
+  "delivered": 10,
+  "results": [
+    {
+      "event": "Primary proof",
+      "dry_run": true,
+      "delivered": false
+    },
+    {
+      "event": "Cross-verify by ling-3.0-flash-fin:free",
+      "dry_run": true,
+      "delivered": false
+    },
+    {
+      "event": "Primary proof",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3697,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Cross-verify by ling-3.0-flash-fin:free",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3698,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Cross-verify by ollama/gemma4-3b-it",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3699,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Module M1 編排中心",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3700,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Module M2 文字解析",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3701,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Module M3 語音合成",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3702,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Module M4 視覺生成",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3703,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Module M5 渲染引擎",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3704,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Module M6 雲端儲存",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3705,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    },
+    {
+      "event": "Module M7 溯源庫",
+      "delivered": true,
+      "channels": [
+        {
+          "name": "webhook",
+          "status": 200,
+          "response": "{\"status\": \"ignored\", \"event\": \"unknown\"}"
+        },
+        {
+          "name": "telegram",
+          "status": 200,
+          "response": "{\"ok\":true,\"result\":{\"message_id\":3706,\"from\":{\"id\":8776627849,\"is_bot\":true,\"first_name\":\"OA_Hermes\",\"username\":\"OA_Hermes_Superbot\"},\"chat\":{\"id\":6387287462,\"first_name\":\"\\u770b\\u770b\",\"last_name\":\""
+        }
+      ]
+    }
+  ]
+}

@@ -31,7 +31,7 @@ jobs:
       - name: Install AI Station
         run: |
           python -m pip install --upgrade pip
-          pip install -e .
+          pip install -e . pytest httpx python-dotenv
 
       - name: Generate all 5T-canon proofs
         run: |
@@ -53,6 +53,8 @@ jobs:
           HERMES_WEBHOOK_SECRET: ${{ secrets.HERMES_WEBHOOK_SECRET }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_HOME_CHANNEL: ${{ secrets.TELEGRAM_HOME_CHANNEL }}
+          # n5t.py prefers TELEGRAM_HOME_CHANNEL; fall back to TELEGRAM_CHAT_ID
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             echo "Dry-run mode — skipping dispatch"
