@@ -13,6 +13,9 @@ from __future__ import annotations
 
 import sys
 import os
+
+from pathlib import Path as _P
+ROOT = _P(os.environ.get("AISTATION_ROOT") or _P(__file__).resolve().parent)
 # Defense: in Windows cron envs without PYTHONIOENCODING, stdout defaults to cp950
 # (Big5) and emoji like ✅ ⚠️ crash the process with UnicodeEncodeError.
 # Force UTF-8 for stdout/stderr BEFORE any other import that might print.
@@ -32,11 +35,11 @@ _WORKDIR = _Path(__file__).resolve().parent
 if str(_WORKDIR) not in sys.path:
     sys.path.insert(0, str(_WORKDIR))
 import json, hashlib, time, uuid, sys, importlib
-sys.path.insert(0, r'C:\Project\aistation')
+sys.path.insert(0, str(ROOT))
 from src import gate5t
 
 PRODUCER = "inclusionai/ling-3.0-flash-fin:free"
-PROOF_DIR = r"C:\Project\aistation\_proof\5t-modules"
+PROOF_DIR = ROOT / "_proof" / "5t-modules"
 
 # 7 module definitions: (module_id, name, code_module, code_function, kind, free_tier)
 MODULES = [

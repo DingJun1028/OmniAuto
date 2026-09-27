@@ -1,9 +1,13 @@
+import os
 """Verify 5T-canon proof integrity."""
 import json, sys
-sys.path.insert(0, r'C:\Project\aistation')
+
+from pathlib import Path as _P
+ROOT = _P(os.environ.get("AISTATION_ROOT") or _P(__file__).resolve().parent)
+sys.path.insert(0, str(ROOT))
 from src import gate5t
 
-with open(r'C:\Project\aistation\5T_canon_proof.json', encoding='utf-8') as f:
+with open(ROOT / '5T_canon_proof.json', encoding='utf-8') as f:
     proof = json.load(f)['5T_Canon_Proof']
 
 locked = gate5t.LockedArtifact(

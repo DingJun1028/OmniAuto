@@ -1,3 +1,4 @@
+import os
 """Cross-verify 5T-canon proof with a SECOND model to prove determinism & provenance independence.
 
 Uses ollama/gemma4-3b-it (free tier) as the second model.
@@ -5,7 +6,10 @@ Two proofs with two independent models should both pass the 5T gate, and
 their hash_locks should differ (because source_origin encodes the model).
 """
 import json, hashlib, time, uuid, sys
-sys.path.insert(0, r'C:\Project\aistation')
+
+from pathlib import Path as _P
+ROOT = _P(os.environ.get("AISTATION_ROOT") or _P(__file__).resolve().parent)
+sys.path.insert(0, str(ROOT))
 from src import gate5t
 
 MODEL_A = "inclusionai/ling-3.0-flash-fin:free"
@@ -117,8 +121,8 @@ def main():
     pB = proof_doc(rB)
     jsonA = json.dumps(pA, ensure_ascii=False, sort_keys=True, indent=2)
     jsonB = json.dumps(pB, ensure_ascii=False, sort_keys=True, indent=2)
-    pathA = r"C:\Project\aistation\5T_canon_proof_modelA.json"
-    pathB = r"C:\Project\aistation\5T_canon_proof_modelB.json"
+    pathA = str(ROOT / "5T_canon_proof_modelA.json")
+    pathB = str(ROOT / "5T_canon_proof_modelB.json")
     with open(pathA, "w", encoding="utf-8") as f: f.write(jsonA)
     with open(pathB, "w", encoding="utf-8") as f: f.write(jsonB)
 

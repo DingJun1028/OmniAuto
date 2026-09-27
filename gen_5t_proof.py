@@ -1,6 +1,10 @@
+import os
 """Generate 5T-canon format proof using OA-Team gate5t."""
 import json, hashlib, time, uuid, sys
-sys.path.insert(0, r'C:\Project\aistation')
+
+from pathlib import Path as _P
+ROOT = _P(os.environ.get("AISTATION_ROOT") or _P(__file__).resolve().parent)
+sys.path.insert(0, str(ROOT))
 from src import gate5t
 
 artifact = {
@@ -101,7 +105,7 @@ proof = {
 proof_json = json.dumps(proof, ensure_ascii=False, sort_keys=True, indent=2)
 proof_hash = hashlib.sha256(proof_json.encode('utf-8')).hexdigest()
 
-with open(r'C:\Project\aistation\5T_canon_proof.json', 'w', encoding='utf-8') as f:
+with open(ROOT / '5T_canon_proof.json', 'w', encoding='utf-8') as f:
     f.write(proof_json)
 
 print(f"\n{'='*60}")
