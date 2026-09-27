@@ -6,10 +6,20 @@ The gateway routes to Telegram + n8n + email (per Hermes WebUI config).
 import os, sys, json, hmac, hashlib, time, base64
 import httpx
 
-# Load .env explicitly so HERMES_WEBHOOK_SECRET is available
+# Repo root = directory containing this script (portable: local + CI)
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+PROOF_DIR = os.path.join(REPO_ROOT, "_proof", "5t-modules")
+
+# Load .env so HERMES_WEBHOOK_SECRET is available. Try repo-local first, then
+# the local dev vault; CI supplies these via GitHub Actions secrets instead.
 try:
     from dotenv import load_dotenv
-    load_dotenv(dotenv_path=r"C:\Project\aistation\.env")
+    for _env in [
+        os.path.join(REPO_ROOT, ".env"),
+        r"C:\Project\aistation\.env",
+    ]:
+        if os.path.exists(_env):
+            load_dotenv(dotenv_path=_env, override=False)
 except Exception:
     pass
 
@@ -123,9 +133,17 @@ def dispatch(event_data: dict, dry_run: bool = False, also_telegram: bool = True
     return result
 
 
+def _load_json(*parts):
+    """Load a proof JSON from the repo. Raises with the resolved path on miss."""
+    path = os.path.join(REPO_ROOT, *parts)
+    if not os.path.exists(path):
+        raise FileNotFoundError(f"5T proof not found: {path}")
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def main():
     """Dispatch all 9 proofs (1 primary + 2 cross-verify + 7 modules)."""
-    sys.path.insert(0, r"C:\Project\aistation")
 
     # Try loading from secret vault (production secrets live there)
     for vault in [
@@ -139,14 +157,10 @@ def main():
             except Exception:
                 pass
 
-    with open(r"C:\Project\aistation\5T_canon_proof.json", encoding="utf-8") as f:
-        primary = json.load(f)["5T_Canon_Proof"]
-    with open(r"C:\Project\aistation\5T_canon_proof_modelA.json", encoding="utf-8") as f:
-        crossA = json.load(f)["5T_Canon_CrossProof"]
-    with open(r"C:\Project\aistation\5T_canon_proof_modelB.json", encoding="utf-8") as f:
-        crossB = json.load(f)["5T_Canon_CrossProof"]
-    with open(r"C:\Project\aistation\_proof\5t-modules\_index.json", encoding="utf-8") as f:
-        modules = json.load(f)["5T_Module_Proofs_Index"]["modules"]
+    primary = _load_json("5T_canon_proof.json")["5T_Canon_Proof"]
+    crossA = _load_json("5T_canon_proof_modelA.json")["5T_Canon_CrossProof"]
+    crossB = _load_json("5T_canon_proof_modelB.json")["5T_Canon_CrossProof"]
+    modules = _load_json("_proof", "5t-modules", "_index.json")["5T_Module_Proofs_Index"]["modules"]
 
     events = [
         {
@@ -220,7 +234,9 @@ def main():
     print(f"  Failed:          {live_attempts - delivered}")
 
     # Persist dispatch log
-    log_path = r"C:\Project\aistation\_proof\5t-canon\_dispatch_log.json"
+    log_dir = os.path.join(REPO_ROOT, "_proof", "5t-canon")
+    os.makedirs(log_dir, exist_ok=True)
+    log_path = os.path.join(log_dir, "_dispatch_log.json")
     with open(log_path, "w", encoding="utf-8") as f:
         json.dump({
             "dispatched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
