@@ -29,22 +29,31 @@ from pathlib import Path
 from typing import Optional
 
 
+# 各 repo 路徑預設為本機開發位置, 可用環境變數覆寫 (CI/其他機器);
+# aistation 預設指向本腳本所在目錄, 這樣 clone 到別處也能跑。
+_SELF_DIR = str(Path(__file__).resolve().parent)
+
+
+def _repo_path(env_key: str, default: str) -> str:
+    return os.environ.get(env_key) or default
+
+
 REPOS = [
     {
         "id": "aistation",
-        "path": r"C:\Project\aistation",
+        "path": _repo_path("AISTATION_ROOT", _SELF_DIR),
         "proof_script": "gen_5t_proof.py",
         "vault_rel": "vault/Agents/04-Index/5T-Canon-AIStation-Daily.md",
     },
     {
         "id": "ftg-journey",
-        "path": r"C:\Project\ftg-journey",
+        "path": _repo_path("FTG_JOURNEY_ROOT", r"C:\Project\ftg-journey"),
         "proof_script": "scripts/gen_5t_proof_ftg.py",
         "vault_rel": "vault/Agents/04-Index/5T-Canon-FTG-Journey-Daily.md",
     },
     {
         "id": "omni-factory",
-        "path": r"C:\Project\omni-factory",
+        "path": _repo_path("OMNI_FACTORY_ROOT", r"C:\Project\omni-factory"),
         "proof_script": "scripts/gen_5t_proof_omni.py",
         "vault_rel": "vault/Agents/04-Index/5T-Canon-OmniFactory-Daily.md",
     },
@@ -219,7 +228,7 @@ def main() -> int:
     print(f"escalation={digest.escalation} entropy={digest.entropy:.3f}")
 
     # Persist digest
-    out_dir = Path(r"C:\Project\aistation\_proof\5t-canon-multi")
+    out_dir = Path(__file__).resolve().parent / "_proof" / "5t-canon-multi"
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"digest_{digest.timestamp}.json"
     with open(out_path, "w", encoding="utf-8") as f:
