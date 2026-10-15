@@ -26,12 +26,44 @@ _pool = ThreadPoolExecutor(max_workers=2, thread_name_prefix="aistation")
 
 
 @atexit.register
-def _shutdown_pool():
+def _shutdown_pool() -> None:
     """Release worker threads on process exit. We do NOT cancel in-flight
     futures (cancel_futures=False) so a render that is still running at
     interpreter shutdown is allowed to finish rather than being killed
     mid-render (which would otherwise orphan the job in `rendering`)."""
     _pool.shutdown(wait=False, cancel_futures=False)
+
+
+def ensure_brand_intro(shots: list, brand_preset: str | None = None) -> bool:
+    """Prepend the brand preset's intro_line to shot 1's narration when absent.
+
+    brand_verify enforces the host signature 「大家好，我是壽司博士」 on the
+    first shot, but free-path scripts don't carry it — the brand promise is
+    an auto-generated intro, so the pipeline injects it here instead of
+    making every script type it by hand. Idempotent: a script that already
+    opens with the signature is left untouched. Never raises — a brand
+    nicety must not kill a render job.
+    """
+    if not shots:
+        return False
+    try:
+        from . import brand as _brand
+        preset = brand_preset or "sushi_dr"
+        intro = _brand.get_brand(preset).get("intro_line", "")
+        if not intro:
+            return False
+        first = shots[0]
+        narration = first.narration if isinstance(first, Shot) else first.get("narration", "")
+        if not narration or "大家好，我是壽司博士" in narration:
+            return False
+        if isinstance(first, Shot):
+            first.narration = intro + narration
+        else:
+            first["narration"] = intro + narration
+        return True
+    except Exception as exc:
+        log.warning("brand intro injection skipped: %s", exc)
+        return False
 
 
 def run_pipeline(job_id: str, script: str, title: str, brand_preset: str | None = None,
@@ -43,6 +75,11 @@ def run_pipeline(job_id: str, script: str, title: str, brand_preset: str | None 
 
     db.update_job(job_id, status="parsing", progress=5)
     shots = parse_script(script)
+    # Brand intro auto-injection (5T Tangible): must happen BEFORE
+    # shot_dicts is built, so the payload, TTS input and brand_verify all
+    # see the same intro-augmented narration.
+    if ensure_brand_intro(shots, brand_preset):
+        log.info("job=%s brand intro injected", job_id)
     shot_dicts = [s.to_dict() if isinstance(s, Shot) else s for s in shots]
     db.update_job(job_id, status="tts", progress=20, payload=__json(shot_dicts))
     log.info("job=%s parsed shots=%d", job_id, len(shots))
