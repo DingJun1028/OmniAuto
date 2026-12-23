@@ -19,8 +19,8 @@ router = APIRouter(prefix="/oci", tags=["oci"])
 
 # ---- config ----
 OCI_BIN = "/home/ubuntu/bin/oci-env"
-COMPARTMENT = "ocid1.tenancy.oc1..aaaaaaaadof5rgb76zexk24q6fnhopqjnrqaxwmeuxunoynw46g3lj3lfnlq"
-REGION = "ap-singapore-1"
+COMPARTMENT = os.environ.get("OCI_COMPARTMENT_ID", "")  # 部署需自填
+REGION = os.environ.get("OCI_REGION", "")  # 部署需自填
 INSTANCES_FILE = Path("/tmp/oci_instances_cache.json")
 OPS_LOG = Path("/tmp/oci_ops.log")
 
@@ -40,6 +40,8 @@ def _log_op(action: str, instance: str, result: str) -> None:
 
 def _oci(cmd: list[str], timeout: int = 30) -> dict:
     """Trustworthy: run oci with locked env, return parsed JSON or raise."""
+    if not COMPARTMENT or not REGION:
+        raise HTTPException(500, "OCI_COMPARTMENT_ID / OCI_REGION not configured")
     env = {**os.environ, "SUPPRESS_LABEL_WARNING": "true"}
     try:
         proc = subprocess.run(
