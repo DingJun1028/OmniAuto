@@ -18,6 +18,8 @@ services:
       AWS_SECRET_ACCESS_KEY: "${AWS_SECRET_ACCESS_KEY:-}"
       AWS_S3_BUCKET: "${AWS_S3_BUCKET:-}"
       AWS_REGION: "${AWS_REGION:-us-east-1}"
+      OCI_COMPARTMENT_ID: "${OCI_COMPARTMENT_ID:-}"
+      OCI_REGION: "${OCI_REGION:-}"
       NCBDB_BASE_URL: "${NCBDB_BASE_URL:-}"
       NCBDB_TOKEN: "${NCBDB_TOKEN:-}"
     volumes:
